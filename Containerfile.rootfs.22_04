@@ -40,6 +40,10 @@ RUN apt install -y \
         bridge-utils \
         libffi7 \
         libvulkan1 \
+        busybox \
+        nvme-cli \
+        libseat1 \
+        efibootmgr \
         libssl1.1 && \
         apt install -y wget cpio busybox && \
         wget http://launchpadlibrarian.net/354032550/libffi6_3.2.1-8_arm64.deb && \

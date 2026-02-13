@@ -35,6 +35,18 @@ jobs:
             l4t_version: "32"
             l4t_bsp: ${L4T32_BSP}
 
+          # Ubuntu 22.04 + L4T 36 (Orin family)
+          - ubuntu: "22.04"
+            board: "jetson-orin-nano"
+            device: "SD"
+            l4t_version: "36"
+            l4t_bsp: ${L4T36_BSP}
+          - ubuntu: "22.04"
+            board: "jetson-orin-nano"
+            device: "USB"
+            l4t_version: "36"
+            l4t_bsp: ${L4T36_BSP}
+
           # Ubuntu 24.04 + L4T 36 (Orin family)
           - ubuntu: "24.04"
             board: "jetson-orin-nano"
